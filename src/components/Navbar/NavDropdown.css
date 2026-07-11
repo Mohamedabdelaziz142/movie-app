@@ -1,0 +1,44 @@
+.drop-down{
+  position:relative;
+}
+
+.drop-down button {
+  background-color: #1a1a2e;
+  color: #646cff;
+  border: none;
+  cursor: pointer;
+}
+.drop-down button.active {
+  color: #e94560;
+}
+.drop-down button:focus:not(:focus-visible) {
+  outline: none;
+}
+.drop-down ul{
+  position:absolute;
+  top:100%;
+  left:0;
+  list-style: none;
+  padding: 8px 0;
+  margin: 0;
+  background-color: #1a1a2e;
+  min-width: 160px;
+}
+.drop-down ul a{
+  display: block;
+  padding: 8px 16px;
+  color: #646cff;
+  text-decoration: none;
+  white-space: nowrap;} 
+  
+.drop-down ul a:hover {
+  background-color: #e94560;
+}
+
+.drop-down ul {
+  display: none;
+}
+
+.drop-down:hover ul {
+  display: block;
+}
