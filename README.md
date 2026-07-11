@@ -85,15 +85,15 @@ src/
 │   │   ├── NavDropdown.css
 │   │   ├── SearchBar.jsx
 │   │   └── SearchBar.css
-│   ├── MovieCard/
-│   │   ├── MovieCard.jsx
-│   │   └── MovieCard.css
+│   ├── Card/
+│   │   ├── Card.jsx
+│   │   └── Card.css
 │   ├── ActorCard/
-│   │   ├── ActorCard.jsx
-│   │   └── ActorCard.css
-│   └── TVShowCard/
-│       ├── TVShowCard.jsx
-│       └── TVShowCard.css
+│       ├── ActorCard.jsx
+│       └── ActorCard.css
+│   
+│       
+│       
 ├── pages/
 │   ├── Home/
 │   │   ├── Home.jsx
