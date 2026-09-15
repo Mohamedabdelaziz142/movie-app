@@ -1,13 +1,15 @@
-import NavBar from "./components/Navbar/Navbar"
-import { Outlet } from "react-router-dom"
+import { Outlet } from 'react-router-dom';
+import NavBar from './components/NavBar/NavBar';
 
 function App() {
   return (
-    <div className="main-page">
+    <div>
       <NavBar />
-      <Outlet /> 
+      <main>
+        <Outlet />
+      </main>
     </div>
-  )
+  );
 }
 
-export default App
+export default App;

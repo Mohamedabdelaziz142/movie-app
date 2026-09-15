@@ -48,33 +48,34 @@ import './Home.css'
   return (
     <div className='home-page'>
         <h2 className='home-title'>Trending Movies Today</h2>
+        {/* Trending Movies Section */}
         <div className='home'>
-          {movies.map((movie)=>(
-            <Link to={`/movie/${movie.id}`} key={movie.id}>
-            <Card 
-              title={movie.title}
-              poster_path={movie.poster_path}
-              release_date={movie.release_date}
-              vote_average={movie.vote_average}
-            />
-          </Link>
-                ))}
-        </div>
-
+        {movies.map((movie) => (
+          <Card 
+            key={movie.id}
+            id={movie.id}
+            title={movie.title}
+            poster_path={movie.poster_path}
+            release_date={movie.release_date}
+            vote_average={movie.vote_average}
+            media_type="movie"
+          />
+        ))}
+      </div>
         <h2 className='home-title'>Trending TV Shows Today</h2>
-        <div className='home'>
-          {TV.map((tv)=>(
-            <Link to={`/tv/${tv.id}`} key={tv.id}>
-            <Card 
-              title={tv.name}
-              poster_path={tv.poster_path}
-              release_date={tv.first_air_date}
-              vote_average={tv.vote_average}
-              type="tv"
-            />
-          </Link>
-                ))}
-        </div>
+       <div className='home'>
+        {TV.map((tv) => (
+          <Card 
+            key={tv.id}
+            id={tv.id}
+            title={tv.name}
+            poster_path={tv.poster_path}
+            release_date={tv.first_air_date}
+            vote_average={tv.vote_average}
+            media_type="tv"
+          />
+        ))}
+      </div>
     </div>
   )
 }

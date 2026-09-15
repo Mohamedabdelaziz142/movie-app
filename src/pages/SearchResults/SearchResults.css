@@ -1,0 +1,16 @@
+/* src/pages/SearchResults/SearchResults.css */
+.search-page {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  color: #ffffff;
+}
+
+.search-page h2 {
+  margin-bottom: 1.5rem;
+}
+
+.no-results {
+  color: #8b949e;
+}

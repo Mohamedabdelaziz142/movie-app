@@ -1,44 +1,99 @@
-.drop-down{
-  position:relative;
+/* Direct Link Styling (MovieDB logo & Actors link) */
+.logo a {
+  color: #ffffff;
+  font-size: 1.35rem;
+  font-weight: 800;
+  text-decoration: none;
 }
 
+.nav-links > a {
+  color: #e2e2e9;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links > a:hover {
+  color: #e94560;
+}
+
+/* Dropdown Container */
+.drop-down {
+  position: relative;
+  display: inline-block;
+}
+
+/* Dropdown Button */
 .drop-down button {
-  background-color: #1a1a2e;
-  color: #646cff;
+  background: transparent;
+  color: #e2e2e9;
   border: none;
   cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 0;
+  font-family: inherit;
+  transition: color 0.2s ease;
 }
+
+.drop-down button:hover,
 .drop-down button.active {
   color: #e94560;
 }
+
 .drop-down button:focus:not(:focus-visible) {
   outline: none;
 }
-.drop-down ul{
-  position:absolute;
-  top:100%;
-  left:0;
-  list-style: none;
-  padding: 8px 0;
-  margin: 0;
-  background-color: #1a1a2e;
-  min-width: 160px;
-}
-.drop-down ul a{
-  display: block;
-  padding: 8px 16px;
-  color: #646cff;
-  text-decoration: none;
-  white-space: nowrap;} 
-  
-.drop-down ul a:hover {
-  background-color: #e94560;
-}
 
+/* Dropdown Menu Container */
 .drop-down ul {
   display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  list-style: none;
+  padding: 8px 0;
+  margin: 6px 0 0 0;
+  background-color: #141422;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  min-width: 170px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  z-index: 1000;
 }
 
-.drop-down:hover ul {
+/* Only show dropdown if it contains item links (prevents empty box on Genres) */
+.drop-down:hover ul:has(li),
+.drop-down:hover ul:has(a) {
   display: block;
+}
+
+/* Dropdown Links */
+.drop-down ul a {
+  display: block;
+  padding: 10px 18px;
+  color: #c2c2d6; 
+  text-decoration: none;
+  white-space: nowrap;
+  font-size: 0.88rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.drop-down ul a:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #e94560;
+}
+/* Keeps the logo white across all states (hover, visited, active) */
+.logo a,
+.logo a:hover,
+.logo a:visited,
+.logo a:active,
+.logo a:focus {
+  color: #ffffff;
+  text-decoration: none;
+}
+.logo a:hover {
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
 }

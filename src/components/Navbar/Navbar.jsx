@@ -39,9 +39,7 @@ const NavBar = () => {
 
   <Link to="/actors">Actors</Link>
 
-    <NavDropdown 
-      title="Genres"
-      options={[]} />
+  <Link to="/genres">Genres</Link>
   </div>
   <SearchBar/>
 </nav>

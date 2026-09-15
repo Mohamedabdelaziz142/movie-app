@@ -1,22 +1,40 @@
-import'./Card.css'
-import PropTypes from "prop-types"
-function Card(props) {
+import { Link } from 'react-router-dom';
+import './Card.css';
+
+export default function Card({ id, title, name, poster_path, release_date, vote_average, media_type }) {
+  const displayTitle = title || name || 'Untitled';
+  const year = release_date ? release_date.substring(0, 4) : '';
+  const typeLabel = media_type ? media_type.toUpperCase() : null;
+
+  const linkPath = media_type === 'person' 
+    ? `/actor/${id}` 
+    : media_type === 'tv' 
+      ? `/tv/${id}` 
+      : `/movie/${id}`;
+
   return (
-    <div className='movie-card'>
-      <img src={`https://image.tmdb.org/t/p/w500${props.poster_path}`} alt={props.title} />
-      <div className="movie-info">
-          <p className="movie-title">{props.title}</p>
-          <p className="movie-date">{new Date(props.release_date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</p>
-          <span className="movie-rating">⭐ {props.vote_average.toFixed(1)}</span>
-       </div>
+    <Link to={linkPath} className="movie-card">
+      <div className="card-poster-wrapper">
+        <img
+          src={poster_path ? `https://image.tmdb.org/t/p/w342${poster_path}` : 'https://placehold.co/342x513?text=No+Image'}
+          alt={displayTitle}
+          loading="lazy"
+        />
       </div>
-)}
-
-export default Card
-
-Card.propTypes = {
-    title: PropTypes.string,
-    poster_path: PropTypes.string,
-    release_date: PropTypes.string,
-    vote_average: PropTypes.number,
+      <div className="movie-info">
+        <h3 className="movie-title">{displayTitle}</h3>
+      <div className="card-metadata">
+          {typeLabel && (
+            <span className={`media-badge badge-${media_type}`}>
+              {typeLabel}
+            </span>
+          )}
+          {year && <span className="meta-year">{year}</span>}
+          {vote_average > 0 && (
+            <span className="movie-rating">★ {vote_average.toFixed(1)}</span>
+          )}
+        </div>
+      </div>
+    </Link>
+  );
 }

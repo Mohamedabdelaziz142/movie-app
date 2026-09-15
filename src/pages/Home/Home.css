@@ -1,24 +1,30 @@
-.home-page{
+.home-page {
   background-color: #1a1a2e;
-  padding: 32px;
+  width: 100%;
+  min-height: 100vh;
+  padding: 2rem 1.5rem;
+  color: #ffffff;
+}
 
+/* Constrains titles and grids while letting background stretch full-width */
+.home-title,
+.home {
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
 }
-.home-page h2{
-  color: white;
-  margin-bottom: 24px;
-  margin-left: 24px;
+
+.home-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
 }
+
 .home {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  gap: 24px;
-  padding: 32px;
-  background-color: #1a1a2e;
-  min-height: 100vh;
-  align-items: start;
-
-}
-.home a {
-  text-decoration: none;
-  color: inherit;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
 }

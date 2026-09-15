@@ -1,0 +1,129 @@
+.genre-page {
+  background-color: #1a1a2e;
+  width: 100%;
+  min-height: 100vh;
+  padding: 2rem 1.5rem;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+/* Center inner content blocks */
+.genre-header-controls,
+.genre-pills,
+.category-grid,
+.pagination,
+.loading-spinner {
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.genre-header-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.type-toggle {
+  display: flex;
+  background-color: #161b22;
+  border-radius: 8px;
+  padding: 4px;
+  border: 1px solid #30363d;
+}
+
+.toggle-btn {
+  background: transparent;
+  border: none;
+  color: #8b949e;
+  padding: 0.5rem 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.toggle-btn.active {
+  background-color: #58a6ff;
+  color: #0d1117;
+}
+
+.genre-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+}
+
+.pill-btn {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  color: #c9d1d9;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pill-btn:hover {
+  border-color: #58a6ff;
+  color: #f0f6fc;
+}
+
+.pill-btn.selected {
+  background-color: #58a6ff;
+  border-color: #58a6ff;
+  color: #0d1117;
+  font-weight: 600;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
+}
+
+.loading-spinner {
+  text-align: center;
+  padding: 4rem 0;
+  color: #8b949e;
+  font-size: 1.1rem;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.pagination-btn {
+  background-color: #161b22;
+  color: #ffffff;
+  border: 1px solid #30363d;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  background-color: #21262d;
+  border-color: #58a6ff;
+}
+
+.pagination-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.page-info {
+  font-size: 0.95rem;
+  color: #8b949e;
+}

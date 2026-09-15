@@ -1,0 +1,145 @@
+.actor-page-container {
+  display: flex;
+  gap: 2.5rem;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+  color: #ffffff;
+}
+
+/* Left Sidebar */
+.actor-sidebar {
+  width: 280px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.actor-image-wrapper {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  border: 1px solid #30363d;
+}
+
+.actor-image-wrapper img {
+  width: 100%;
+  display: block;
+}
+
+.actor-quick-info {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.actor-quick-info h3 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+  border-bottom: 1px solid #30363d;
+  padding-bottom: 0.5rem;
+}
+
+.info-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.85rem;
+}
+
+.info-group:last-child {
+  margin-bottom: 0;
+}
+
+.info-label {
+  font-size: 0.8rem;
+  color: #8b949e;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.info-value {
+  font-size: 0.95rem;
+  color: #c9d1d9;
+  margin-top: 2px;
+}
+
+/* Right Content Area */
+.actor-main-content {
+  flex: 1;
+  min-width: 0; /* Prevents flex children from overflowing */
+}
+
+.actor-name {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.5px;
+}
+
+.bio-section {
+  margin-bottom: 2.5rem;
+}
+
+.bio-section h2, .credits-section h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: #ffffff;
+}
+
+.bio-text {
+  line-height: 1.7;
+  color: #8b949e;
+  font-size: 1rem;
+  white-space: pre-line;
+}
+
+/* Horizontal Scroll Row */
+.credits-row {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  padding-bottom: 1rem;
+}
+
+.credits-row::-webkit-scrollbar {
+  height: 8px;
+}
+
+.credits-row::-webkit-scrollbar-track {
+  background: #161b22;
+  border-radius: 4px;
+}
+
+.credits-row::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 4px;
+}
+
+.credit-card-item {
+  flex: 0 0 175px;
+}
+
+/* Responsive Stacking */
+@media (max-width: 850px) {
+  .actor-page-container {
+    flex-direction: column;
+    padding: 1.5rem;
+  }
+
+  .actor-sidebar {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .actor-name {
+    font-size: 2rem;
+    text-align: center;
+  }
+}
